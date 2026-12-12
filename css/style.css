@@ -543,3 +543,47 @@ a:focus {
         border-color: #ffffff !important;
     }
 }
+/* Resume case studies and native section navigation. */
+html { scroll-behavior: smooth; scroll-padding-top: 5.25rem; }
+html:not(.portfolio-motion) [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    pointer-events: auto !important;
+}
+:focus-visible { outline: 2px solid #5eead4; outline-offset: 4px; }
+.portfolio-projects {
+    padding: clamp(3.5rem, 8vw, 6rem) 1rem;
+    background: radial-gradient(ellipse at 30% 0%, #142d36 0%, #0f172a 50%, #0c1424 100%);
+    border-block: 1px solid #243346;
+}
+.portfolio-projects-inner { max-width: 72rem; margin-inline: auto; }
+.portfolio-projects-intro { max-width: 43rem; margin-bottom: 2rem; }
+.portfolio-projects-intro h2 {
+    font-size: clamp(2.2rem, 5vw, 3.7rem); line-height: 1.05; letter-spacing: -.04em;
+    font-weight: 750; margin: .6rem 0 1rem;
+}
+.portfolio-projects-intro p:not(.case-kicker), .case-description, .case-details p {
+    color: #c2ccda; line-height: 1.65;
+}
+.case-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; }
+.case-study {
+    background: #121e2f; border: 1px solid #33455b; border-radius: 1rem;
+    display: flex; flex-direction: column; gap: .95rem; min-width: 0;
+    padding: clamp(1rem, 2.1vw, 1.55rem);
+}
+.case-kicker { color: #77e2cd; font-size: .875rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.case-study h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); font-weight: 700; line-height: 1.2; }
+.case-metric { padding: .8rem 0 .8rem .8rem; border-left: 3px solid #2dd4bf; }
+.case-metric strong { display: block; font-size: 1.15rem; color: #effefa; }
+.case-metric span { color: #b0bfce; font-size: .875rem; }
+.case-flow, .case-stack { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .45rem; }
+.case-flow li, .case-stack li { border-radius: .4rem; padding: .24rem .5rem; font-size: .875rem; }
+.case-flow li { background: #20384a; color: #c8fff2; }
+.case-stack li { border: 1px solid #354a61; color: #c2ccda; }
+.case-details { padding: .65rem 0; border-top: 1px solid #33455b; }
+.case-details summary { cursor: pointer; font-weight: 650; color: #f1f5f9; }
+.case-details p { margin-top: .5rem; }
+.case-repo { color: #81efda; font-weight: 650; text-decoration: underline; text-underline-offset: .2em; margin-top: auto; }
+@media (max-width: 62rem) { .case-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 43rem) { .case-grid { grid-template-columns: minmax(0,1fr); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

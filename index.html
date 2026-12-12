@@ -58,7 +58,7 @@
                     </div>
                 </div>
                 <div class="md:hidden">
-                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white">
+                    <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation" aria-controls="mobile-menu" aria-expanded="false" class="text-gray-300 hover:text-white">
                         <i class="fas fa-bars text-xl"></i>
                     </button>
                 </div>
@@ -86,7 +86,7 @@
             <div class="mb-8">
                 <img src="https://cdn1.genspark.ai/user-upload-image/crawler_linkedin_profile_thumbnails/28e5eb2a-a2de-360e-8524-e135199cffe0" 
                      alt="Shri Ganesh Suryawanshi" 
-                     class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-devops-accent shadow-2xl animate-pulse-slow">
+                     class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-devops-accent shadow-2xl ">
             </div>
             
             <h1 class="text-5xl md:text-7xl font-bold mb-4 bg-gradient-to-r from-white via-devops-accent to-devops-blue bg-clip-text text-transparent">
@@ -94,7 +94,7 @@
             </h1>
             
             <div class="text-xl md:text-2xl text-gray-300 mb-6 font-mono">
-                <span class="typing-animation"></span>
+                <span>DevOps Engineer</span>
             </div>
             
             <p class="text-lg md:text-xl text-gray-400 mb-8 max-w-3xl mx-auto leading-relaxed">
@@ -155,13 +155,12 @@
                     <h3 class="text-2xl font-semibold mb-6 text-devops-accent">My DevOps Journey</h3>
                     <div class="space-y-4 text-gray-300 leading-relaxed">
                         <p>
-                            I am Shri Ganesh Suryawanshi, a results-driven DevOps and Cloud Engineer passionate about 
-                            building scalable, automated, and reliable systems that accelerate software delivery.
+                            I’m a Bengaluru-based DevOps Engineer at Tech4biz Solutions, supporting CI/CD,
+                            cloud infrastructure, and monitoring for 6+ microservices across AWS and GCP.
                         </p>
                         <p>
-                            With expertise in <strong class="text-white">AWS, Jenkins, Docker, Kubernetes, Linux, Maven, Git, and CI/CD pipelines</strong>, 
-                            I focus on bridging the gap between development and operations to deliver faster, more secure, 
-                            and high-quality solutions.
+                            I use <strong class="text-white">Kubernetes, Terraform, Jenkins, and Argo CD</strong> to automate
+                            deployments, and Prometheus and Grafana to spot production issues earlier.
                         </p>
                         <p>
                             My journey began in Computer Science Engineering, where I completed impactful projects that 
@@ -171,12 +170,12 @@
                     
                     <div class="mt-8 grid grid-cols-2 gap-4">
                         <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
-                            <div class="text-3xl font-bold text-devops-accent">40%</div>
-                            <div class="text-sm text-gray-400">Deployment Time Reduced</div>
+                            <div class="text-3xl font-bold text-devops-accent">70%</div>
+                            <div class="text-sm text-gray-400">Less manual release effort</div>
                         </div>
                         <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
-                            <div class="text-3xl font-bold text-devops-accent">100%</div>
-                            <div class="text-sm text-gray-400">Build Reliability</div>
+                            <div class="text-3xl font-bold text-devops-accent">40%</div>
+                            <div class="text-sm text-gray-400">Lower mean time to detect</div>
                         </div>
                     </div>
                 </div>
@@ -321,19 +320,43 @@
                     <div class="md:flex items-center">
                         <div class="md:w-1/2 md:pr-8 text-right">
                             <div class="experience-card">
-                                <span class="experience-date">Feb 2025 - Present</span>
+                                <span class="experience-date">Jan 2026 - Present</span>
                                 <h3 class="text-2xl font-semibold text-devops-accent">DevOps Engineer</h3>
-                                <h4 class="text-xl text-gray-300 mb-4">QSpiders - Software Testing Training Institute</h4>
+                                <h4 class="text-xl text-gray-300 mb-4">Tech4biz Solutions Pvt. Ltd.</h4>
                                 <p class="text-gray-400">
-                                    Java Developer & DevOps Enthusiast skilled in Full Stack Development, CI/CD, 
-                                    Cloud, and Automation Tools. Contributing to educational excellence through 
-                                    technical training and infrastructure management.
+                                    Support CI/CD, cloud infrastructure, and monitoring for 6+ microservices. Built deployment
+                                    pipelines using Jenkins, GitHub Actions, and Argo CD that reduced manual release effort by 70%.
                                 </p>
                                 <div class="flex flex-wrap gap-2 mt-4 justify-end">
-                                    <span class="tech-tag">Java</span>
+                                    <span class="tech-tag">AWS &amp; GCP</span>
                                     <span class="tech-tag">CI/CD</span>
-                                    <span class="tech-tag">Cloud</span>
-                                    <span class="tech-tag">Automation</span>
+                                    <span class="tech-tag">Terraform</span>
+                                    <span class="tech-tag">Argo CD</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hidden md:block w-8 h-8 bg-devops-accent rounded-full border-4 border-gray-800 absolute left-1/2 transform -translate-x-1/2"></div>
+                        <div class="md:w-1/2 md:pl-8"></div>
+                    </div>
+                </div>
+
+                <!-- Internship -->
+                <div class="experience-item mb-12" data-aos="fade-up">
+                    <div class="md:flex items-center">
+                        <div class="md:w-1/2 md:pr-8 text-right">
+                            <div class="experience-card">
+                                <span class="experience-date">Feb 2025 - Aug 2025</span>
+                                <h3 class="text-2xl font-semibold text-devops-accent">DevOps Intern</h3>
+                                <h4 class="text-xl text-gray-300 mb-4">QSpiders</h4>
+                                <p class="text-gray-400">
+                                    Containerized four Java applications with Docker, built Jenkins pipelines, and automated AWS
+                                    provisioning with Terraform.
+                                </p>
+                                <div class="flex flex-wrap gap-2 mt-4 justify-end">
+                                    <span class="tech-tag">Docker</span>
+                                    <span class="tech-tag">Jenkins</span>
+                                    <span class="tech-tag">AWS</span>
+                                    <span class="tech-tag">Terraform</span>
                                 </div>
                             </div>
                         </div>
@@ -349,9 +372,9 @@
                         <div class="hidden md:block w-8 h-8 bg-devops-blue rounded-full border-4 border-gray-800 absolute left-1/2 transform -translate-x-1/2"></div>
                         <div class="md:w-1/2 md:pl-8">
                             <div class="experience-card">
-                                <span class="experience-date">2021 - Present</span>
-                                <h3 class="text-2xl font-semibold text-devops-blue">Computer Science Engineering</h3>
-                                <h4 class="text-xl text-gray-300 mb-4">Navodaya Institute of Technology, RAICHUR</h4>
+                                <span class="experience-date">2021 - 2025</span>
+                                <h3 class="text-2xl font-semibold text-devops-blue">B.E. in Computer Science</h3>
+                                <h4 class="text-xl text-gray-300 mb-4">Navodaya Institute of Technology, Raichur (VTU)</h4>
                                 <p class="text-gray-400">
                                     Building strong foundation in Computer Science with focus on software engineering, 
                                     system design, and emerging technologies. Completed multiple projects in DevOps, 
@@ -398,188 +421,44 @@
     </section>
 
     <!-- Projects Section -->
-    <section id="projects" class="py-20 bg-gray-900">
-        <div class="max-w-6xl mx-auto px-4">
-            <div class="text-center mb-16" data-aos="fade-up">
-                <h2 class="text-4xl md:text-5xl font-bold mb-4">Featured Projects</h2>
-                <div class="w-24 h-1 bg-devops-accent mx-auto"></div>
-                <p class="text-gray-400 mt-4 max-w-2xl mx-auto">
-                    Explore my key projects that demonstrate expertise in DevOps, automation, and innovative solutions.
-                </p>
-            </div>
-            
-            <div class="grid md:grid-cols-2 gap-8">
-                <!-- CI/CD Pipeline Project -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-                    <div class="project-header">
-                        <i class="fas fa-code-branch text-devops-accent text-2xl"></i>
-                        <h3 class="text-2xl font-semibold ml-3">CI/CD Pipeline Automation</h3>
-                    </div>
-                    <div class="project-body">
-                        <p class="text-gray-400 mb-4">
-                            Built and automated a complete CI/CD pipeline using Jenkins, Maven, Git, and Docker, 
-                            reducing deployment time by 40% and improving build reliability to 100%.
-                        </p>
-                        <div class="project-features mb-4">
-                            <div class="feature-item">
-                                <i class="fas fa-check text-green-400 mr-2"></i>
-                                <span>Automated build and deployment process</span>
-                            </div>
-                            <div class="feature-item">
-                                <i class="fas fa-check text-green-400 mr-2"></i>
-                                <span>40% reduction in deployment time</span>
-                            </div>
-                            <div class="feature-item">
-                                <i class="fas fa-check text-green-400 mr-2"></i>
-                                <span>Enhanced build reliability and monitoring</span>
-                            </div>
-                        </div>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="tech-tag">Jenkins</span>
-                            <span class="tech-tag">Maven</span>
-                            <span class="tech-tag">Git</span>
-                            <span class="tech-tag">Docker</span>
-                            <span class="tech-tag">AWS</span>
-                        </div>
-                        <div class="project-actions">
-                            <button class="btn-primary btn-sm">
-                                <i class="fas fa-eye mr-1"></i>View Details
-                            </button>
-                            <button class="btn-secondary btn-sm">
-                                <i class="fab fa-github mr-1"></i>Source Code
-                            </button>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Jarvis AI Assistant Project -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="project-header">
-                        <i class="fas fa-robot text-devops-accent text-2xl"></i>
-                        <h3 class="text-2xl font-semibold ml-3">Jarvis AI Assistant</h3>
-                    </div>
-                    <div class="project-body">
-                        <p class="text-gray-400 mb-4">
-                            Developed a personal AI assistant with real-time voice commands, grammar correction, 
-                            system control, and advanced task automation using NLP and Computer Vision.
-                        </p>
-                        <div class="project-features mb-4">
-                            <div class="feature-item">
-                                <i class="fas fa-check text-green-400 mr-2"></i>
-                                <span>Real-time voice recognition and commands</span>
-                            </div>
-                            <div class="feature-item">
-                                <i class="fas fa-check text-green-400 mr-2"></i>
-                                <span>Face detection and computer vision</span>
-                            </div>
-                            <div class="feature-item">
-                                <i class="fas fa-check text-green-400 mr-2"></i>
-                                <span>Natural Language Processing integration</span>
-                            </div>
-                        </div>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">NLP</span>
-                            <span class="tech-tag">Computer Vision</span>
-                            <span class="tech-tag">Speech Recognition</span>
-                            <span class="tech-tag">AI/ML</span>
-                        </div>
-                        <div class="project-actions">
-                            <button class="btn-primary btn-sm">
-                                <i class="fas fa-eye mr-1"></i>View Details
-                            </button>
-                            <button class="btn-secondary btn-sm">
-                                <i class="fab fa-github mr-1"></i>Source Code
-                            </button>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Restaurant Table Booking System -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="300">
-                    <div class="project-header">
-                        <i class="fas fa-utensils text-devops-accent text-2xl"></i>
-                        <h3 class="text-2xl font-semibold ml-3">Restaurant Table Booking System</h3>
-                    </div>
-                    <div class="project-body">
-                        <p class="text-gray-400 mb-4">
-                            Online restaurant table booking system with real-time availability, user management, 
-                            and automated booking confirmations. Deployed using containerized infrastructure.
-                        </p>
-                        <div class="project-features mb-4">
-                            <div class="feature-item">
-                                <i class="fas fa-check text-green-400 mr-2"></i>
-                                <span>Real-time table availability</span>
-                            </div>
-                            <div class="feature-item">
-                                <i class="fas fa-check text-green-400 mr-2"></i>
-                                <span>User authentication and management</span>
-                            </div>
-                            <div class="feature-item">
-                                <i class="fas fa-check text-green-400 mr-2"></i>
-                                <span>Automated booking notifications</span>
-                            </div>
-                        </div>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="tech-tag">Java</span>
-                            <span class="tech-tag">Spring Boot</span>
-                            <span class="tech-tag">MySQL</span>
-                            <span class="tech-tag">Docker</span>
-                            <span class="tech-tag">HTML/CSS/JS</span>
-                        </div>
-                        <div class="project-actions">
-                            <button class="btn-primary btn-sm">
-                                <i class="fas fa-eye mr-1"></i>View Details
-                            </button>
-                            <button class="btn-secondary btn-sm">
-                                <i class="fab fa-github mr-1"></i>Source Code
-                            </button>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Employee Record Management -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="400">
-                    <div class="project-header">
-                        <i class="fas fa-users-cog text-devops-accent text-2xl"></i>
-                        <h3 class="text-2xl font-semibold ml-3">Employee Record Management</h3>
-                    </div>
-                    <div class="project-body">
-                        <p class="text-gray-400 mb-4">
-                            Comprehensive employee management system with CRUD operations, role-based access, 
-                            and automated reporting. Implemented with cloud-native architecture and CI/CD deployment.
-                        </p>
-                        <div class="project-features mb-4">
-                            <div class="feature-item">
-                                <i class="fas fa-check text-green-400 mr-2"></i>
-                                <span>Complete CRUD operations</span>
-                            </div>
-                            <div class="feature-item">
-                                <i class="fas fa-check text-green-400 mr-2"></i>
-                                <span>Role-based access control</span>
-                            </div>
-                            <div class="feature-item">
-                                <i class="fas fa-check text-green-400 mr-2"></i>
-                                <span>Automated reporting and analytics</span>
-                            </div>
-                        </div>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="tech-tag">Java</span>
-                            <span class="tech-tag">Spring Boot</span>
-                            <span class="tech-tag">PostgreSQL</span>
-                            <span class="tech-tag">AWS</span>
-                            <span class="tech-tag">Jenkins</span>
-                        </div>
-                        <div class="project-actions">
-                            <button class="btn-primary btn-sm">
-                                <i class="fas fa-eye mr-1"></i>View Details
-                            </button>
-                            <button class="btn-secondary btn-sm">
-                                <i class="fab fa-github mr-1"></i>Source Code
-                            </button>
-                        </div>
-                    </div>
-                </div>
+    <section id="projects" class="portfolio-projects" aria-labelledby="projects-title">
+        <div class="portfolio-projects-inner">
+            <header class="portfolio-projects-intro">
+                <p class="case-kicker">Selected work</p>
+                <h2 id="projects-title">DevOps projects</h2>
+                <p>Three hands-on projects covering cloud infrastructure, secure releases, and production monitoring.</p>
+            </header>
+            <div class="case-grid">
+                <article class="case-study">
+                    <p class="case-kicker">Cloud infrastructure</p>
+                    <h3>Three-Tier Cloud-Native Application on AWS</h3>
+                    <div class="case-metric"><strong>500+ test requests/min</strong><span>99% success rate in load testing</span></div>
+                    <p class="case-description">Deployed a frontend, backend, and PostgreSQL on AWS EC2 behind an Nginx reverse proxy with SSL/TLS.</p>
+                    <ol class="case-flow" aria-label="Architecture overview"><li>Nginx + TLS</li><li>Docker app tiers</li><li>PostgreSQL</li></ol>
+                    <details class="case-details"><summary>Implementation notes</summary><p>Reusable Terraform modules, container health checks, and restart policies cut environment setup time by 60%.</p></details>
+                    <ul class="case-stack" aria-label="Tools used"><li>Docker</li><li>AWS EC2</li><li>Terraform</li><li>Nginx</li><li>SSL/TLS</li></ul>
+
+                </article>
+                <article class="case-study">
+                    <p class="case-kicker">Release engineering</p>
+                    <h3>End-to-End CI/CD Pipeline with DevSecOps</h3>
+                    <div class="case-metric"><strong>7 pipeline stages</strong><span>From source to Kubernetes release</span></div>
+                    <p class="case-description">Built a pipeline with Maven, Jenkins, SonarQube, Docker, Trivy, Argo CD, and Kubernetes. Quality and security checks run before rollout.</p>
+                    <ol class="case-flow" aria-label="Architecture overview"><li>Build</li><li>Scan</li><li>Sync</li><li>Release</li></ol>
+                    <details class="case-details"><summary>Implementation notes</summary><p>Used blue-green and rolling deployments with automated rollback when health checks failed.</p></details>
+                    <ul class="case-stack" aria-label="Tools used"><li>Docker</li><li>Jenkins</li><li>SonarQube</li><li>Trivy</li><li>Argo CD</li><li>Kubernetes</li></ul>
+                    <a class="case-repo" href="https://github.com/Ganesh4365/cloud-native-devsecops-platform">Cloud-Native DevSecOps Platform on GitHub</a>
+                </article>
+                <article class="case-study">
+                    <p class="case-kicker">Reliability engineering</p>
+                    <h3>Kubernetes Microservices Deployment &amp; Observability</h3>
+                    <div class="case-metric"><strong>1,000+ concurrent requests</strong><span>In load testing</span></div>
+                    <p class="case-description">Deployed five microservices with Helm and Ingress, with environment-specific configuration and secret management.</p>
+                    <ol class="case-flow" aria-label="Architecture overview"><li>Ingress</li><li>Helm services</li><li>Prometheus + Grafana</li></ol>
+                    <details class="case-details"><summary>Implementation notes</summary><p>Configured horizontal pod autoscaling and dashboards for CPU, memory, and pod health during load testing.</p></details>
+                    <ul class="case-stack" aria-label="Tools used"><li>Docker</li><li>Kubernetes</li><li>Helm</li><li>Prometheus</li><li>Grafana</li></ul>
+
+                </article>
             </div>
         </div>
     </section>
@@ -588,11 +467,10 @@
     <section id="contact" class="py-20 bg-gray-800">
         <div class="max-w-4xl mx-auto px-4">
             <div class="text-center mb-16" data-aos="fade-up">
-                <h2 class="text-4xl md:text-5xl font-bold mb-4">Let's Build Something Amazing</h2>
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Contact</h2>
                 <div class="w-24 h-1 bg-devops-accent mx-auto"></div>
                 <p class="text-gray-400 mt-4 max-w-2xl mx-auto">
-                    Ready to accelerate your DevOps journey? Let's connect and discuss how I can contribute 
-                    to building efficient, scalable, and future-ready systems for your organization.
+                    I’m open to DevOps, site reliability, and platform engineering roles in Bengaluru or remote within India.
                 </p>
             </div>
             
@@ -614,9 +492,9 @@
                             <i class="fab fa-linkedin text-devops-accent text-xl"></i>
                             <div>
                                 <h4 class="font-semibold">LinkedIn</h4>
-                                <a href="https://www.linkedin.com/in/ganesh-suryawanshi-" 
+                                <a href="https://www.linkedin.com/in/ganesh-suryawanshi"
                                    class="text-devops-accent hover:text-white transition-colors">
-                                   linkedin.com/in/ganesh-suryawanshi-
+                                   linkedin.com/in/ganesh-suryawanshi
                                 </a>
                             </div>
                         </div>
@@ -625,17 +503,17 @@
                             <i class="fas fa-briefcase text-devops-accent text-xl"></i>
                             <div>
                                 <h4 class="font-semibold">Current Role</h4>
-                                <p class="text-gray-400">DevOps Engineer at QSpiders</p>
+                                <p class="text-gray-400">DevOps Engineer at Tech4biz Solutions</p>
                             </div>
                         </div>
                     </div>
                     
                     <div class="mt-8">
-                        <h4 class="font-semibold mb-4">Why Work With Me?</h4>
+                        <h4 class="font-semibold mb-4">What I work on</h4>
                         <ul class="space-y-2 text-gray-400">
                             <li class="flex items-center">
                                 <i class="fas fa-check text-green-400 mr-3"></i>
-                                Proven track record in reducing deployment time
+                                Reduced manual release effort through CI/CD automation
                             </li>
                             <li class="flex items-center">
                                 <i class="fas fa-check text-green-400 mr-3"></i>
@@ -653,35 +531,15 @@
                     </div>
                 </div>
                 
-                <!-- Contact Form -->
+                <!-- Direct contact -->
                 <div data-aos="fade-left">
                     <div class="bg-gray-900 rounded-lg p-8">
-                        <h3 class="text-2xl font-semibold mb-6">Send Message</h3>
-                        <form id="contactForm" class="space-y-6">
-                            <div>
-                                <label class="block text-sm font-medium mb-2">Name</label>
-                                <input type="text" id="name" required 
-                                       class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:border-devops-accent focus:outline-none transition-colors">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium mb-2">Email</label>
-                                <input type="email" id="email" required 
-                                       class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:border-devops-accent focus:outline-none transition-colors">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium mb-2">Subject</label>
-                                <input type="text" id="subject" required 
-                                       class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:border-devops-accent focus:outline-none transition-colors">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium mb-2">Message</label>
-                                <textarea id="message" rows="4" required 
-                                          class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:border-devops-accent focus:outline-none transition-colors"></textarea>
-                            </div>
-                            <button type="submit" class="btn-primary w-full">
-                                <i class="fas fa-paper-plane mr-2"></i>Send Message
-                            </button>
-                        </form>
+                        <h3 class="text-2xl font-semibold mb-4">Email me</h3>
+                        <p class="text-gray-400 mb-4">For DevOps, site reliability, or platform engineering opportunities, send me a note.</p>
+                        <a class="text-devops-accent hover:text-white underline break-all" href="mailto:shriganeshsuryawanshi44@gmail.com">
+                            shriganeshsuryawanshi44@gmail.com
+                        </a>
+                        <p class="text-sm text-gray-400 mt-3">This link opens your email app. You can also copy the address.</p>
                     </div>
                 </div>
             </div>
@@ -694,17 +552,14 @@
             <div class="mb-6">
                 <h3 class="text-xl font-semibold mb-4">Connect With Me</h3>
                 <div class="flex justify-center space-x-6">
-                    <a href="https://www.linkedin.com/in/ganesh-suryawanshi-" class="social-link">
-                        <i class="fab fa-linkedin"></i>
+                    <a href="https://www.linkedin.com/in/ganesh-suryawanshi" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
                     </a>
-                    <a href="#" class="social-link">
-                        <i class="fab fa-github"></i>
+                    <a href="https://github.com/Ganesh4365" class="social-link" aria-label="GitHub">
+                        <i class="fab fa-github" aria-hidden="true"></i>
                     </a>
-                    <a href="#" class="social-link">
-                        <i class="fab fa-twitter"></i>
-                    </a>
-                    <a href="#" class="social-link">
-                        <i class="fas fa-envelope"></i>
+                    <a href="mailto:shriganeshsuryawanshi44@gmail.com" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
                     </a>
                 </div>
             </div>
