@@ -2,27 +2,21 @@
 document.addEventListener('DOMContentLoaded', function() {
     
     // Initialize AOS (Animate On Scroll)
-    AOS.init({
+    if (window.AOS && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        AOS.init({
         duration: 1000,
         easing: 'ease-out-cubic',
         once: true,
         offset: 100
-    });
+        });
+        document.documentElement.classList.add('portfolio-motion');
+    }
     
     // Navigation functionality
     initNavigation();
     
-    // Typing animation
-    initTypingAnimation();
-    
     // Skills chart
-    initSkillsChart();
-    
-    // Smooth scrolling
-    initSmoothScrolling();
-    
-    // Contact form
-    initContactForm();
+    if (window.Chart) initSkillsChart();
     
     // Mobile menu
     initMobileMenu();
@@ -31,7 +25,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initScrollAnimations();
     
     // Particle animation
-    initParticleAnimation();
+    if (document.documentElement.classList.contains('portfolio-motion')) initParticleAnimation();
     
     // Performance monitoring
     initPerformanceMonitoring();
@@ -73,51 +67,6 @@ function initNavigation() {
                 });
             }
         });
-    }
-}
-
-// Typing Animation
-function initTypingAnimation() {
-    const typingElement = document.querySelector('.typing-animation');
-    const texts = [
-        'DevOps Engineer',
-        'Cloud Architect', 
-        'CI/CD Specialist',
-        'Infrastructure Automation Expert',
-        'Kubernetes Engineer',
-        'AWS Solutions Architect'
-    ];
-    
-    let textIndex = 0;
-    let charIndex = 0;
-    let isDeleting = false;
-    
-    function typeText() {
-        const currentText = texts[textIndex];
-        
-        if (isDeleting) {
-            typingElement.textContent = currentText.substring(0, charIndex - 1);
-            charIndex--;
-        } else {
-            typingElement.textContent = currentText.substring(0, charIndex + 1);
-            charIndex++;
-        }
-        
-        let timeout = isDeleting ? 100 : 150;
-        
-        if (!isDeleting && charIndex === currentText.length) {
-            timeout = 2000; // Pause at end
-            isDeleting = true;
-        } else if (isDeleting && charIndex === 0) {
-            isDeleting = false;
-            textIndex = (textIndex + 1) % texts.length;
-        }
-        
-        setTimeout(typeText, timeout);
-    }
-    
-    if (typingElement) {
-        setTimeout(typeText, 500);
     }
 }
 
@@ -246,123 +195,27 @@ function initSkillsChart() {
     new Chart(ctx, config);
 }
 
-// Smooth Scrolling
-function initSmoothScrolling() {
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-            const target = document.querySelector(this.getAttribute('href'));
-            if (target) {
-                const offsetTop = target.offsetTop - 80; // Account for fixed navbar
-                
-                window.scrollTo({
-                    top: offsetTop,
-                    behavior: 'smooth'
-                });
-            }
-        });
-    });
-}
-
-// Contact Form Handler
-function initContactForm() {
-    const contactForm = document.getElementById('contactForm');
-    
-    if (contactForm) {
-        contactForm.addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            // Get form data
-            const formData = new FormData(contactForm);
-            const data = {
-                name: formData.get('name') || document.getElementById('name').value,
-                email: formData.get('email') || document.getElementById('email').value,
-                subject: formData.get('subject') || document.getElementById('subject').value,
-                message: formData.get('message') || document.getElementById('message').value
-            };
-            
-            // Validate form
-            if (!validateForm(data)) {
-                return;
-            }
-            
-            // Simulate form submission (replace with actual submission logic)
-            showFormSuccess();
-            
-            // Reset form
-            contactForm.reset();
-        });
-    }
-    
-    function validateForm(data) {
-        const errors = [];
-        
-        if (!data.name || data.name.trim().length < 2) {
-            errors.push('Name must be at least 2 characters long');
-        }
-        
-        if (!data.email || !isValidEmail(data.email)) {
-            errors.push('Please enter a valid email address');
-        }
-        
-        if (!data.subject || data.subject.trim().length < 5) {
-            errors.push('Subject must be at least 5 characters long');
-        }
-        
-        if (!data.message || data.message.trim().length < 10) {
-            errors.push('Message must be at least 10 characters long');
-        }
-        
-        if (errors.length > 0) {
-            showFormErrors(errors);
-            return false;
-        }
-        
-        return true;
-    }
-    
-    function isValidEmail(email) {
-        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        return emailRegex.test(email);
-    }
-    
-    function showFormErrors(errors) {
-        const errorHtml = errors.map(error => `<div class="text-red-400 text-sm mb-2">${error}</div>`).join('');
-        showNotification(errorHtml, 'error');
-    }
-    
-    function showFormSuccess() {
-        showNotification('Thank you! Your message has been sent successfully. I\'ll get back to you soon!', 'success');
-    }
-}
-
-// Mobile Menu Toggle
+// Mobile navigation: keep visual and assistive states in sync.
 function initMobileMenu() {
-    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    
-    if (mobileMenuBtn && mobileMenu) {
-        mobileMenuBtn.addEventListener('click', function() {
-            mobileMenu.classList.toggle('hidden');
-            
-            // Toggle icon
-            const icon = mobileMenuBtn.querySelector('i');
-            if (mobileMenu.classList.contains('hidden')) {
-                icon.className = 'fas fa-bars text-xl';
-            } else {
-                icon.className = 'fas fa-times text-xl';
-            }
-        });
-        
-        // Close mobile menu when clicking on links
-        mobileMenu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', function() {
-                mobileMenu.classList.add('hidden');
-                const icon = mobileMenuBtn.querySelector('i');
-                icon.className = 'fas fa-bars text-xl';
-            });
-        });
+    const button = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    if (!button || !menu) return;
+    const icon = button.querySelector('i');
+    function setOpen(open) {
+        menu.classList.toggle('hidden', !open);
+        button.setAttribute('aria-expanded', String(open));
+        if (icon) icon.className = open ? 'fas fa-times text-xl' : 'fas fa-bars text-xl';
     }
+    button.addEventListener('click', () => setOpen(button.getAttribute('aria-expanded') !== 'true'));
+    menu.addEventListener('click', (event) => {
+        if (event.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') {
+            setOpen(false);
+            button.focus();
+        }
+    });
 }
 
 // Scroll-based Animations
